@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop NFC Keychains | EZasTAP Digital Business Cards</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white">
+
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto font-orbitron">
+        <div class="text-2xl font-black tracking-tighter uppercase">
+            EZ<span class="lowercase text-xs align-middle mx-1 text-gray-400">as</span><span class="text-blue-600">TAP</span>
+        </div>
+        <div class="flex space-x-6 text-xs uppercase tracking-widest text-gray-400">
+            <a href="index.html" class="hover:text-white transition">Home</a>
+            <a href="products.html" class="text-white border-b border-blue-600">Shop</a>
+            <a href="about.html" class="hover:text-white transition">About</a>
+        </div>
+    </nav>
+
+    <section class="py-12 text-center border-b border-gray-900">
+        <h1 class="font-orbitron text-4xl font-black uppercase tracking-tighter mb-2">Digital Business Cards</h1>
+        <p class="text-blue-500 font-bold tracking-widest text-xs uppercase">NFC Powered • 3D Printed • Huntington Beach</p>
+    </section>
+
+    <main class="max-w-6xl mx-auto px-6 py-20 grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+        
+        <div class="feature-card bg-gray-950/30 flex flex-col">
+            <div class="mb-6">
+                <h3 class="font-orbitron text-xl font-black uppercase text-blue-500">The Mechanic</h3>
+                <p class="text-gray-400 text-sm mt-2 leading-relaxed">
+                    Custom built for durability. One tap to share your shop's location, contact info, or booking page.
+                </p>
+            </div>
+            
+            <div id='product-component-1770691455181'></div>
+            <script type="text/javascript">
+            (function () {
+              var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+              if (window.ShopifyBuy) { if (window.ShopifyBuy.UI) { ShopifyBuyInit(); } else { loadScript(); } } else { loadScript(); }
+              function loadScript() {
+                var script = document.createElement('script');
+                script.async = true; script.src = scriptURL;
+                (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+                script.onload = ShopifyBuyInit;
+              }
+              function ShopifyBuyInit() {
+                var client = ShopifyBuy.buildClient({
+                  domain: '1r4rki-k0.myshopify.com',
+                  storefrontAccessToken: 'd5302174114132410dfe27e80674e1f4',
+                });
+                ShopifyBuy.UI.onReady(client).then(function (ui) {
+                  ui.createComponent('product', {
+                    id: '7974023168111',
+                    node: document.getElementById('product-component-1770691455181'),
+                    moneyFormat: '%24%7B%7Bamount%7D%7D',
+                    options: {
+                      "product": {
+                        "styles": {
+                          "button": {
+                            "font-family": "Orbitron, sans-serif",
+                            "font-weight": "900",
+                            "background-color": "#0000FF", /* Your Brand Blue */
+                            "color": "#ffffff",
+                            "border-radius": "40px",
+                            ":hover": { "background-color": "#1e40af" }
+                          }
+                        },
+                        "text": { "button": "Add to cart" }
+                      },
+                      "cart": {
+                        "styles": {
+                          "button": { "background-color": "#0000FF", "font-family": "Orbitron, sans-serif" }
+                        }
+                      }
+                    }
+                  });
+                });
+              }
+            })();
+            </script>
+            </div>
+
+        <div class="feature-card border-dashed border-gray-800 flex items-center justify-center opacity-50">
+            <span class="text-xs uppercase tracking-widest text-gray-600">Next Card Coming Soon</span>
+        </div>
+
+    </main>
+
+    <footer class="p-12 text-center text-gray-600 text-[10px] tracking-[0.3em] uppercase">
+        &copy; 2026 EZasTAP. Built for the hustle.
+    </footer>
+</body>
+</html>

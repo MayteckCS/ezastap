@@ -1,0 +1,50 @@
+/* EZasTAP GLOBAL STYLES */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&display=swap');
+
+:root {
+    --bg-black: #000000;
+    --brand-blue: #0000FF; /* Mayteck/EZasTAP Blue */
+    --accent-silver: #C0C0C0; /* Silver Silk color */
+    --text-gray: #9ca3af;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: white;
+    font-family: 'sans-serif';
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+/* Orbitron Branding */
+.font-orbitron { font-family: 'Orbitron', sans-serif; }
+
+.hero-gradient {
+    background: radial-gradient(circle at top right, #1e3a8a, #000000);
+}
+
+/* Shopify Button Branding Override */
+.shopify-buy__btn {
+    background-color: var(--brand-blue) !important;
+    border-radius: 9999px !important;
+    font-family: 'Orbitron', sans-serif !important;
+    font-weight: 900 !important;
+    transition: transform 0.2s ease !important;
+}
+
+.shopify-buy__btn:hover {
+    transform: scale(1.05) !important;
+    filter: brightness(1.2);
+}
+
+/* Reusable Card Styles */
+.feature-card {
+    padding: 2rem;
+    border: 1px solid #1f2937;
+    border-radius: 1.5rem;
+    transition: border-color 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: var(--brand-blue);
+}
